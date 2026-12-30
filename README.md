@@ -129,6 +129,7 @@ Papers, surveys, and theory to build a deep understanding.
 ## Evaluation & Observability
 
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - Standard benchmark runner.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compares recorded observations across agent missions to locate step-level differences in reported token counts.
 - [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) - Live benchmark results.
 - [HELM](https://github.com/stanford-crfm/helm) - Stanford holistic evaluation.
 - [Ragas](https://github.com/explodinggradients/ragas) - RAG-specific evaluation.
